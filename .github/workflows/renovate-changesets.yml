@@ -6,6 +6,6 @@ on:
 
 jobs:
   update:
-    uses: mscharley/.github/.github/workflows/renovate-changesets.yml@ae426a730765ce329007ee079c62ae0ab43a93c2 # main
+    uses: mscharley/.github/.github/workflows/renovate-changesets.yml@9fb7fe360942ee0c7c0838dbb9abe53a2b07535c # main
     secrets:
       token: ${{ secrets.DEPENDENCY_UPDATE_GITHUB_TOKEN }}
