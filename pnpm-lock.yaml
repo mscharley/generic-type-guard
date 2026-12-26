@@ -132,8 +132,8 @@ importers:
         specifier: 0.5.21
         version: 0.5.21
       testdouble:
-        specifier: 4.0.0
-        version: 4.0.0
+        specifier: 4.1.0
+        version: 4.1.0
       ts-node:
         specifier: 10.9.2
         version: 10.9.2(@swc/core@1.16.22)(@types/node@24.19.5)(typescript@5.9.3)
@@ -3467,8 +3467,8 @@ packages:
     resolution: {integrity: sha512-u9E6A+ZDYdp7a4WnarkXPZOx8Ilz46+kby6p1yZ8zsGTz9gYa6FIS7lj2oezzNKmtdyyJNNmmXDppga5GB7kSw==}
     engines: {node: '>=18'}
 
-  testdouble@4.0.0:
-    resolution: {integrity: sha512-UkMDn3G8+kaPBFhw64r0zImPiECiAoY9J85NWMNBmduUXncbyKhO6rf0w6+ZBmG8F5HGS+1yrNTK+6y28aeKvQ==}
+  testdouble@4.1.0:
+    resolution: {integrity: sha512-idPDeARLhv5yNfeZZWJY3Fudj58jYB6K7yrwO7djvtupxD/PAt45WINeTcVeNbF72Rbbv0KoOpIJthhxMANI0w==}
     engines: {node: '>= 22'}
 
   theredoc@1.0.0:
@@ -7563,7 +7563,7 @@ snapshots:
       glob: 10.5.0
       minimatch: 10.2.6
 
-  testdouble@4.0.0:
+  testdouble@4.1.0:
     dependencies:
       lodash: 4.18.1
       quibble: 0.13.0
